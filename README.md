@@ -1,19 +1,9 @@
 
 <h1 align="center">Massamba GUEYE </h1>
 
-<h3 align="center">
-  Data Engineer | Analytics Engineer
-</h3>
+<h3 align="center">Data Engineer | Analytics Engineer | Consultant-Formateur Data &amp; Cloud</h3>
 
-<p align="center">
-  Azure & Microsoft Fabric | Python, SQL, DBT, Snowflake
-  <br>
-  Consultant-Formateur Data & Cloud
-</p>
-
-<p align="center">
-  Paris, France
-</p>
+<p align="center">Paris, France</p>
 
 ---
 
