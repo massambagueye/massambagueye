@@ -12,18 +12,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/massambagueye/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:m.massamba.gueye@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://massambagueye.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
-
-<p align="center">
   Paris, France
 </p>
 
@@ -213,10 +201,19 @@ de niveau Master et cycle ingénieur.
 
 ---
 
-## Connect with me
+## Contact Me
 
-- LinkedIn: [Massamba GUEYE](https://www.linkedin.com/in/massambagueye/)
-- Email: [m.massamba.gueye@gmail.com](mailto:m.massamba.gueye@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/massambagueye/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:m.massamba.gueye@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://massambagueye.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
 
 ---
 
